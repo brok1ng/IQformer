@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(python -c ' *)",
+      "Bash(7z x *)",
+      "Bash(\"/c/Program Files/7-Zip/7z.exe\" x \"E:/基于听觉注意力的电磁信号处理方法/droneRFb/twin_droneRFa/twin_droneRF.zip\" -o\"E:/基于听觉注意力的电磁信号处理方法/droneRFb/twin_droneRFa/extracted\" -y)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Bash(where 7z)",
+      "Bash(unzip -l twin_droneRF.zip)",
+      "Bash(sed 's/_slice_.*//g')",
+      "Bash(python *)",
+      "Bash(sed 's/_slice_[0-9]*\\\\.mat//')",
+      "Bash(grep -v \"^train$\")",
+      "Bash(grep -v \"^test$\")",
+      "Bash(node *)",
+      "Bash(npm install *)",
+      "Read(//c/Users/Admin/.claude/skills/docx/**)",
+      "Bash(npm init *)"
+    ]
+  }
+}

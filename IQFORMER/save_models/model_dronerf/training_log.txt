@@ -1,0 +1,36 @@
+Device: cuda
+Pretrained: E:\基于听觉注意力的电磁信号处理方法\IQFORMER\save_models\model_2016.10a_60_256_0.001_IQFormer\weight.pt
+Data root: E:\基于听觉注意力的电磁信号处理方法\droneRFb\twin_droneRFa\twin_droneRF
+Train: 87080, Val: 21770, Test: 0
+Pretrained loaded: 192 keys, skipped: 2 keys
+Model device: cuda:0
+AMP: enabled
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+GPU Memory: 4.0 GB
+
+=== Phase 1: Linear Probe ===
+[P1] Epoch 1/15 | Train Loss=2.5153 Acc=0.1234 F1=0.0739 | Val Loss=2.4865 Acc=0.1358 F1=0.0583
+  -> Saved best model (val_acc=0.1358)
+[P1] Epoch 2/15 | Train Loss=2.4763 Acc=0.1374 F1=0.0691 | Val Loss=2.4674 Acc=0.1406 F1=0.0695
+  -> Saved best model (val_acc=0.1406)
+[P1] Epoch 3/15 | Train Loss=2.4618 Acc=0.1411 F1=0.0713 | Val Loss=2.4604 Acc=0.1418 F1=0.0706
+  -> Saved best model (val_acc=0.1418)
+[P1] Epoch 4/15 | Train Loss=2.4581 Acc=0.1454 F1=0.0809 | Val Loss=2.4569 Acc=0.1439 F1=0.0806
+  -> Saved best model (val_acc=0.1439)
+[P1] Epoch 5/15 | Train Loss=2.4515 Acc=0.1495 F1=0.0848 | Val Loss=2.4527 Acc=0.1480 F1=0.0820
+  -> Saved best model (val_acc=0.1480)
+[P1] Epoch 6/15 | Train Loss=2.4502 Acc=0.1490 F1=0.0853 | Val Loss=2.4498 Acc=0.1479 F1=0.0809
+[P1] Epoch 7/15 | Train Loss=2.4461 Acc=0.1493 F1=0.0864 | Val Loss=2.4476 Acc=0.1457 F1=0.0834
+[P1] Epoch 8/15 | Train Loss=2.4434 Acc=0.1495 F1=0.0875 | Val Loss=2.4401 Acc=0.1536 F1=0.0838
+  -> Saved best model (val_acc=0.1536)
+[P1] Epoch 9/15 | Train Loss=2.4409 Acc=0.1526 F1=0.0894 | Val Loss=2.4407 Acc=0.1507 F1=0.0852
+[P1] Epoch 10/15 | Train Loss=2.4409 Acc=0.1518 F1=0.0907 | Val Loss=2.4404 Acc=0.1489 F1=0.0870
+[P1] Epoch 11/15 | Train Loss=2.4376 Acc=0.1530 F1=0.0906 | Val Loss=2.4401 Acc=0.1500 F1=0.0923
+[P1] Epoch 12/15 | Train Loss=2.4368 Acc=0.1531 F1=0.0933 | Val Loss=2.4370 Acc=0.1512 F1=0.0970
+[P1] Epoch 13/15 | Train Loss=2.4360 Acc=0.1540 F1=0.0946 | Val Loss=2.4362 Acc=0.1477 F1=0.0891
+[P1] Epoch 14/15 | Train Loss=2.4358 Acc=0.1530 F1=0.0951 | Val Loss=2.4329 Acc=0.1582 F1=0.1027
+  -> Saved best model (val_acc=0.1582)
+[P1] Epoch 15/15 | Train Loss=2.4341 Acc=0.1546 F1=0.0955 | Val Loss=2.4344 Acc=0.1533 F1=0.0968
+
+=== Phase 2: Fine-tune Top Layers ===
+[P2] Epoch 1/25 | Train Loss=2.4217 Acc=0.1576 F1=0.0995 | Val Loss=2.4145 Acc=0.1542 F1=0.0988
